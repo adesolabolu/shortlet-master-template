@@ -858,4 +858,16 @@ header[id] {
   .sl-filter-bar {
     padding: 0.85rem 1rem;
   }
+  .kd-navbar-logo-svg {
+    height: 30px !important;
+    max-width: 145px !important;
+  }
+  .kd-navbar-button-wrapper {
+    gap: 0.4rem !important;
+  }
+  .kd-navbar-button-wrapper .kd-button-secondary-small {
+    padding: 0.45rem 0.68rem !important;
+    font-size: 0.75rem !important;
+    white-space: nowrap !important;
+  }
 }
