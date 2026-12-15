@@ -1,0 +1,17 @@
+/*
+ * PER-CLIENT BRAND PALETTE - the ONLY place colours should change.
+ * Loaded last, after main.css and kadara-extras.css.
+ * --urban-green  : primary brand colour (buttons, accents, dark sections)
+ * --kd-accent-rgb: the same primary colour as "R, G, B" (used for tints/borders)
+ * --kd-deep      : very dark shade of the primary (overlays, video backdrop)
+ * --kd-deep-rgb  : the same dark shade as "R, G, B"
+ */
+:root {
+  --urban-green: #33483e;
+  --kd-accent-rgb: 51, 72, 62;
+  --kd-deep: #1c2822;
+  --kd-deep-rgb: 14, 24, 19;
+  --urban-black: #2e2e2e;
+  --urban-white: #fafafa;
+  --kd-cream: #f4f1ea;
+}
